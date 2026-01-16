@@ -1,0 +1,74 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background: #f4f6f8;
+  margin: 0 auto !important;
+
+}
+
+.todo {
+  width: 350px;
+  margin: 40px auto;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 70%;
+}
+
+.todo input {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.todo .add-btn {
+  width: 95%;
+  padding: 8px;
+  border: none;
+  background: #6b0505;
+  color: white;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.todo .add-btn:hover {
+  background: #b80b0b;
+}
+
+.todo ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 16px;
+}
+
+.todo li {
+  background: #f9fafb;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.todo .done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
+.todo .actions button {
+  margin-right: 6px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.todo .toggle {
+  background: #8d8d8c;
+  color: white;
+}
+
+.todo .delete {
+  background: #ce1212;
+  color: white;
+}
